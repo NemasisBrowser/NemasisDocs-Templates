@@ -1,0 +1,58 @@
+name: Build Template Catalog
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'templates/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate templates.json
+        run: |
+          python3 - << 'EOF'
+          import os, json, urllib.parse
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          branch = "main"
+          base_raw = f"https://githubusercontent.com{repo}/{branch}"
+          catalog = []
+
+          for root, _, files in os.walk("templates"):
+              for f in sorted(files):
+                  if f.startswith("."):
+                      continue
+                  rel_path = os.path.join(root, f).replace("\\", "/")
+                  parts = rel_path.split("/")
+                  category = parts[1] if len(parts) > 2 else "General"
+                  title = os.path.splitext(f)[0].replace("-", " ").replace("_", " ").title()
+                  encoded_path = urllib.parse.quote(rel_path)
+
+                  catalog.append({
+                      "id": os.path.splitext(f)[0].lower(),
+                      "title": title,
+                      "category": category,
+                      "file_name": f,
+                      "extension": os.path.splitext(f)[1].lower(),
+                      "download_url": f"{base_raw}/{encoded_path}"
+                  })
+
+          with open("templates.json", "w", encoding="utf-8") as out:
+              json.dump(catalog, out, indent=2)
+          EOF
+
+      - name: Commit updated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add templates.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update templates.json" && git push)
