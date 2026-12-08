@@ -24,7 +24,7 @@ jobs:
 
           repo = os.environ["GITHUB_REPOSITORY"]
           branch = "main"
-          base_raw = f"https://githubusercontent.com{repo}/{branch}"
+          base_raw = f"https://raw.githubusercontent.com/{repo}/{branch}"
           allowed_exts = {".ott", ".odt", ".docx", ".doc", ".rtf", ".txt", ".md", ".html"}
           catalog = []
 
