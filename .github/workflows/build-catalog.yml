@@ -1,3 +1,22 @@
+name: Build Template Catalog
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'templates/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate templates.json
         run: |
           python3 - << 'EOF'
@@ -5,7 +24,7 @@
 
           repo = os.environ["GITHUB_REPOSITORY"]
           branch = "main"
-          base_raw = f"https://raw.githubusercontent.com/{repo}/{branch}"
+          base_raw = f"https://githubusercontent.com{repo}/{branch}"
           allowed_exts = {".ott", ".odt", ".docx", ".doc", ".rtf", ".txt", ".md", ".html"}
           catalog = []
 
@@ -34,3 +53,10 @@
           with open("templates.json", "w", encoding="utf-8") as out:
               json.dump(catalog, out, indent=2)
           EOF
+
+      - name: Commit updated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add templates.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update templates.json" && git push)
