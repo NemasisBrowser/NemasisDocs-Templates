@@ -1,427 +1,83 @@
 [
   {
-    "id": "coverpage_dark_banner",
-    "title": "Coverpage Dark Banner",
-    "category": "cover_pages",
-    "file_name": "CoverPage_Dark_Banner.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Dark_Banner.docx"
-  },
-  {
-    "id": "coverpage_formal_centered",
-    "title": "Coverpage Formal Centered",
-    "category": "cover_pages",
-    "file_name": "CoverPage_Formal_Centered.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Formal_Centered.docx"
-  },
-  {
-    "id": "coverpage_vertical_accent",
-    "title": "Coverpage Vertical Accent",
-    "category": "cover_pages",
-    "file_name": "CoverPage_Vertical_Accent.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Vertical_Accent.docx"
-  },
-  {
-    "id": "coverletter_classic_traditional",
-    "title": "Coverletter Classic Traditional",
-    "category": "letters_and_memos",
-    "file_name": "CoverLetter_Classic_Traditional.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Classic_Traditional.docx"
-  },
-  {
-    "id": "coverletter_left_sidebar",
-    "title": "Coverletter Left Sidebar",
-    "category": "letters_and_memos",
-    "file_name": "CoverLetter_Left_Sidebar.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Left_Sidebar.docx"
-  },
-  {
-    "id": "coverletter_top_banner",
-    "title": "Coverletter Top Banner",
-    "category": "letters_and_memos",
-    "file_name": "CoverLetter_Top_Banner.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Top_Banner.docx"
-  },
-  {
-    "id": "classic_burgundy_letter",
-    "title": "Classic Burgundy Letter",
-    "category": "letters_and_memos",
-    "file_name": "classic_burgundy_letter.ott",
+    "id": "academic_and_teaching_document_template",
+    "title": "Academic And Teaching Document Template",
+    "category": "academic_and_teaching",
+    "file_name": "academic_and_teaching_document_template.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/classic_burgundy_letter.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_document_template.ott"
   },
   {
-    "id": "classic_warm_gold_letters",
-    "title": "Classic Warm Gold Letters",
-    "category": "letters_and_memos",
-    "file_name": "classic_warm_gold_letters.ott",
+    "id": "academic_and_teaching_document_template_6",
+    "title": "Academic And Teaching Document Template 6",
+    "category": "academic_and_teaching",
+    "file_name": "academic_and_teaching_document_template_6.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/classic_warm_gold_letters.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_document_template_6.ott"
   },
   {
-    "id": "letter_template_001",
-    "title": "Letter Template 001",
-    "category": "letters_and_memos",
-    "file_name": "letter_template_001.ott",
+    "id": "academic_and_teaching_template",
+    "title": "Academic And Teaching Template",
+    "category": "academic_and_teaching",
+    "file_name": "academic_and_teaching_template.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/letter_template_001.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_template.ott"
   },
   {
-    "id": "modern_charcoal_business_letter",
-    "title": "Modern Charcoal Business Letter",
-    "category": "letters_and_memos",
-    "file_name": "modern_charcoal_business_letter.ott",
+    "id": "academic_template_123",
+    "title": "Academic Template 123",
+    "category": "academic_and_teaching",
+    "file_name": "academic_template_123.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_charcoal_business_letter.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_template_123.ott"
   },
   {
-    "id": "modern_emerald_clean_letter",
-    "title": "Modern Emerald Clean Letter",
-    "category": "letters_and_memos",
-    "file_name": "modern_emerald_clean_letter.ott",
+    "id": "classic_burgundy_template",
+    "title": "Classic Burgundy Template",
+    "category": "academic_and_teaching",
+    "file_name": "classic_burgundy_template.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_emerald_clean_letter.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/classic_burgundy_template.ott"
   },
   {
-    "id": "modern_indigo_letter_template",
-    "title": "Modern Indigo Letter Template",
-    "category": "letters_and_memos",
-    "file_name": "modern_indigo_letter_template.ott",
+    "id": "effective_teaching_strategies_classroom_management",
+    "title": "Effective Teaching Strategies Classroom Management",
+    "category": "academic_and_teaching",
+    "file_name": "effective_teaching_strategies_classroom_management.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_indigo_letter_template.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/effective_teaching_strategies_classroom_management.ott"
   },
   {
-    "id": "modern_slate_teal_letter",
-    "title": "Modern Slate Teal Letter",
-    "category": "letters_and_memos",
-    "file_name": "modern_slate_teal_letter.ott",
+    "id": "modern_charcoal_teaching_document",
+    "title": "Modern Charcoal Teaching Document",
+    "category": "academic_and_teaching",
+    "file_name": "modern_charcoal_teaching_document.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_slate_teal_letter.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_charcoal_teaching_document.ott"
   },
   {
-    "id": "naval_crew_letter",
-    "title": "Naval Crew Letter",
-    "category": "letters_and_memos",
-    "file_name": "naval_crew_letter.ott",
+    "id": "modern_emerald_clean_template",
+    "title": "Modern Emerald Clean Template",
+    "category": "academic_and_teaching",
+    "file_name": "modern_emerald_clean_template.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/naval_crew_letter.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_emerald_clean_template.ott"
   },
   {
-    "id": "sample_letter_template",
-    "title": "Sample Letter Template",
-    "category": "letters_and_memos",
-    "file_name": "sample_letter_template.ott",
+    "id": "modern_indigo_academic_template",
+    "title": "Modern Indigo Academic Template",
+    "category": "academic_and_teaching",
+    "file_name": "modern_indigo_academic_template.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/sample_letter_template.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_indigo_academic_template.ott"
   },
   {
-    "id": "template_letter_001",
-    "title": "Template Letter 001",
-    "category": "letters_and_memos",
-    "file_name": "template_letter_001.ott",
+    "id": "modern_slate_teaching_document",
+    "title": "Modern Slate Teaching Document",
+    "category": "academic_and_teaching",
+    "file_name": "modern_slate_teaching_document.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/template_letter_001.ott"
-  },
-  {
-    "id": "invoice_dark_header",
-    "title": "Invoice Dark Header",
-    "category": "billing_and_forms",
-    "file_name": "Invoice_Dark_Header.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Dark_Header.docx"
-  },
-  {
-    "id": "invoice_minimalist_green",
-    "title": "Invoice Minimalist Green",
-    "category": "billing_and_forms",
-    "file_name": "Invoice_Minimalist_Green.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Minimalist_Green.docx"
-  },
-  {
-    "id": "invoice_twocolumn_split",
-    "title": "Invoice Twocolumn Split",
-    "category": "billing_and_forms",
-    "file_name": "Invoice_TwoColumn_Split.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_TwoColumn_Split.docx"
-  },
-  {
-    "id": "billing_and_forms_document",
-    "title": "Billing And Forms Document",
-    "category": "billing_and_forms",
-    "file_name": "billing_and_forms_document.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_and_forms_document.ott"
-  },
-  {
-    "id": "billing_and_forms_document_123",
-    "title": "Billing And Forms Document 123",
-    "category": "billing_and_forms",
-    "file_name": "billing_and_forms_document_123.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_and_forms_document_123.ott"
-  },
-  {
-    "id": "billing_form_123",
-    "title": "Billing Form 123",
-    "category": "billing_and_forms",
-    "file_name": "billing_form_123.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_form_123.ott"
-  },
-  {
-    "id": "billing_form_123_7",
-    "title": "Billing Form 123 7",
-    "category": "billing_and_forms",
-    "file_name": "billing_form_123_7.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_form_123_7.ott"
-  },
-  {
-    "id": "billing_template",
-    "title": "Billing Template",
-    "category": "billing_and_forms",
-    "file_name": "billing_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template.ott"
-  },
-  {
-    "id": "billing_template_123456",
-    "title": "Billing Template 123456",
-    "category": "billing_and_forms",
-    "file_name": "billing_template_123456.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template_123456.ott"
-  },
-  {
-    "id": "billing_template_2023_01",
-    "title": "Billing Template 2023 01",
-    "category": "billing_and_forms",
-    "file_name": "billing_template_2023_01.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template_2023_01.ott"
-  },
-  {
-    "id": "classic_burgundy_billing_form",
-    "title": "Classic Burgundy Billing Form",
-    "category": "billing_and_forms",
-    "file_name": "classic_burgundy_billing_form.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/classic_burgundy_billing_form.ott"
-  },
-  {
-    "id": "classic_warm_gold_billing_form",
-    "title": "Classic Warm Gold Billing Form",
-    "category": "billing_and_forms",
-    "file_name": "classic_warm_gold_billing_form.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/classic_warm_gold_billing_form.ott"
-  },
-  {
-    "id": "modern_charcoal_tech_billing_form",
-    "title": "Modern Charcoal Tech Billing Form",
-    "category": "billing_and_forms",
-    "file_name": "modern_charcoal_tech_billing_form.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/modern_charcoal_tech_billing_form.ott"
-  },
-  {
-    "id": "classic_burgundy_formal_menu",
-    "title": "Classic Burgundy Formal Menu",
-    "category": "everyday_lists_and_menus",
-    "file_name": "classic_burgundy_formal_menu.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_burgundy_formal_menu.ott"
-  },
-  {
-    "id": "classic_executive_lists",
-    "title": "Classic Executive Lists",
-    "category": "everyday_lists_and_menus",
-    "file_name": "classic_executive_lists.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_executive_lists.ott"
-  },
-  {
-    "id": "classic_warm_gold_lists",
-    "title": "Classic Warm Gold Lists",
-    "category": "everyday_lists_and_menus",
-    "file_name": "classic_warm_gold_lists.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_warm_gold_lists.ott"
-  },
-  {
-    "id": "daily_essentials_menu_template",
-    "title": "Daily Essentials Menu Template",
-    "category": "everyday_lists_and_menus",
-    "file_name": "daily_essentials_menu_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/daily_essentials_menu_template.ott"
-  },
-  {
-    "id": "daily_pantry_inventory",
-    "title": "Daily Pantry Inventory",
-    "category": "everyday_lists_and_menus",
-    "file_name": "daily_pantry_inventory.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/daily_pantry_inventory.ott"
-  },
-  {
-    "id": "everyday_lists_menu_template",
-    "title": "Everyday Lists Menu Template",
-    "category": "everyday_lists_and_menus",
-    "file_name": "everyday_lists_menu_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/everyday_lists_menu_template.ott"
-  },
-  {
-    "id": "everyday_lists_menu_template_6",
-    "title": "Everyday Lists Menu Template 6",
-    "category": "everyday_lists_and_menus",
-    "file_name": "everyday_lists_menu_template_6.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/everyday_lists_menu_template_6.ott"
-  },
-  {
-    "id": "grocery_list_template",
-    "title": "Grocery List Template",
-    "category": "everyday_lists_and_menus",
-    "file_name": "grocery_list_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template.ott"
-  },
-  {
-    "id": "grocery_list_template_5",
-    "title": "Grocery List Template 5",
-    "category": "everyday_lists_and_menus",
-    "file_name": "grocery_list_template_5.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template_5.ott"
-  },
-  {
-    "id": "grocery_list_template_7",
-    "title": "Grocery List Template 7",
-    "category": "everyday_lists_and_menus",
-    "file_name": "grocery_list_template_7.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template_7.ott"
-  },
-  {
-    "id": "resume_banner_photo_twocol",
-    "title": "Resume Banner Photo Twocol",
-    "category": "resumes_and_cv",
-    "file_name": "Resume_Banner_Photo_TwoCol.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Banner_Photo_TwoCol.docx"
-  },
-  {
-    "id": "resume_classic_centered",
-    "title": "Resume Classic Centered",
-    "category": "resumes_and_cv",
-    "file_name": "Resume_Classic_Centered.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_Centered.docx"
-  },
-  {
-    "id": "resume_executive_topright",
-    "title": "Resume Executive Topright",
-    "category": "resumes_and_cv",
-    "file_name": "Resume_Executive_TopRight.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Executive_TopRight.docx"
-  },
-  {
-    "id": "resume_sidebar_photo",
-    "title": "Resume Sidebar Photo",
-    "category": "resumes_and_cv",
-    "file_name": "Resume_Sidebar_Photo.docx",
-    "extension": ".docx",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Sidebar_Photo.docx"
-  },
-  {
-    "id": "burgundy_classic_resume",
-    "title": "Burgundy Classic Resume",
-    "category": "resumes_and_cv",
-    "file_name": "burgundy_classic_resume.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/burgundy_classic_resume.ott"
-  },
-  {
-    "id": "classic_corporate_navy_resume",
-    "title": "Classic Corporate Navy Resume",
-    "category": "resumes_and_cv",
-    "file_name": "classic_corporate_navy_resume.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_corporate_navy_resume.ott"
-  },
-  {
-    "id": "classic_editorial_resume_template",
-    "title": "Classic Editorial Resume Template",
-    "category": "resumes_and_cv",
-    "file_name": "classic_editorial_resume_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_editorial_resume_template.ott"
-  },
-  {
-    "id": "classic_warm_gold_cv_template",
-    "title": "Classic Warm Gold Cv Template",
-    "category": "resumes_and_cv",
-    "file_name": "classic_warm_gold_cv_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_warm_gold_cv_template.ott"
-  },
-  {
-    "id": "emerald_resume_template",
-    "title": "Emerald Resume Template",
-    "category": "resumes_and_cv",
-    "file_name": "emerald_resume_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/emerald_resume_template.ott"
-  },
-  {
-    "id": "executive_classic_cv",
-    "title": "Executive Classic Cv",
-    "category": "resumes_and_cv",
-    "file_name": "executive_classic_cv.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/executive_classic_cv.ott"
-  },
-  {
-    "id": "modern_bold_indigo_resume_template",
-    "title": "Modern Bold Indigo Resume Template",
-    "category": "resumes_and_cv",
-    "file_name": "modern_bold_indigo_resume_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_bold_indigo_resume_template.ott"
-  },
-  {
-    "id": "modern_charcoal_techno_resume",
-    "title": "Modern Charcoal Techno Resume",
-    "category": "resumes_and_cv",
-    "file_name": "modern_charcoal_techno_resume.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_charcoal_techno_resume.ott"
-  },
-  {
-    "id": "modern_minimalist_cv_template",
-    "title": "Modern Minimalist Cv Template",
-    "category": "resumes_and_cv",
-    "file_name": "modern_minimalist_cv_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_minimalist_cv_template.ott"
-  },
-  {
-    "id": "modern_slate_resume",
-    "title": "Modern Slate Resume",
-    "category": "resumes_and_cv",
-    "file_name": "modern_slate_resume.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_slate_resume.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_slate_teaching_document.ott"
   },
   {
     "id": "burgundy_classic_invitation",
@@ -504,6 +160,30 @@
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cards_and_invitations/modern_slate_teal_invitation.ott"
   },
   {
+    "id": "proposal_classic_01_executive_doublerule",
+    "title": "Proposal Classic 01 Executive Doublerule",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Classic_01_Executive_DoubleRule.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Classic_01_Executive_DoubleRule.docx"
+  },
+  {
+    "id": "proposal_classic_02_academic_grant",
+    "title": "Proposal Classic 02 Academic Grant",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Classic_02_Academic_Grant.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Classic_02_Academic_Grant.docx"
+  },
+  {
+    "id": "proposal_classic_05_consulting_sow",
+    "title": "Proposal Classic 05 Consulting Sow",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Classic_05_Consulting_SOW.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Classic_05_Consulting_SOW.docx"
+  },
+  {
     "id": "proposal_executive_callout",
     "title": "Proposal Executive Callout",
     "category": "reports_and_proposals",
@@ -520,12 +200,68 @@
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Milestone_Grid.docx"
   },
   {
+    "id": "proposal_modern_01_blue_callout",
+    "title": "Proposal Modern 01 Blue Callout",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Modern_01_Blue_Callout.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Modern_01_Blue_Callout.docx"
+  },
+  {
+    "id": "proposal_modern_02_teal_milestones",
+    "title": "Proposal Modern 02 Teal Milestones",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Modern_02_Teal_Milestones.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Modern_02_Teal_Milestones.docx"
+  },
+  {
+    "id": "proposal_modern_03_navy_sidebar",
+    "title": "Proposal Modern 03 Navy Sidebar",
+    "category": "reports_and_proposals",
+    "file_name": "Proposal_Modern_03_Navy_Sidebar.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Modern_03_Navy_Sidebar.docx"
+  },
+  {
     "id": "proposal_sidebar_snapshot",
     "title": "Proposal Sidebar Snapshot",
     "category": "reports_and_proposals",
     "file_name": "Proposal_Sidebar_Snapshot.docx",
     "extension": ".docx",
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Proposal_Sidebar_Snapshot.docx"
+  },
+  {
+    "id": "report_classic_03_forest_financial",
+    "title": "Report Classic 03 Forest Financial",
+    "category": "reports_and_proposals",
+    "file_name": "Report_Classic_03_Forest_Financial.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Report_Classic_03_Forest_Financial.docx"
+  },
+  {
+    "id": "report_classic_04_legal_diligence",
+    "title": "Report Classic 04 Legal Diligence",
+    "category": "reports_and_proposals",
+    "file_name": "Report_Classic_04_Legal_Diligence.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Report_Classic_04_Legal_Diligence.docx"
+  },
+  {
+    "id": "report_modern_04_indigo_kpi",
+    "title": "Report Modern 04 Indigo Kpi",
+    "category": "reports_and_proposals",
+    "file_name": "Report_Modern_04_Indigo_KPI.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Report_Modern_04_Indigo_KPI.docx"
+  },
+  {
+    "id": "report_modern_05_swiss_postmortem",
+    "title": "Report Modern 05 Swiss Postmortem",
+    "category": "reports_and_proposals",
+    "file_name": "Report_Modern_05_Swiss_Postmortem.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/reports_and_proposals/Report_Modern_05_Swiss_Postmortem.docx"
   },
   {
     "id": "project_progress_update",
@@ -688,84 +424,188 @@
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/promotions/promotions_template.ott"
   },
   {
-    "id": "academic_and_teaching_document_template",
-    "title": "Academic And Teaching Document Template",
-    "category": "academic_and_teaching",
-    "file_name": "academic_and_teaching_document_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_document_template.ott"
+    "id": "coverletter_classic_traditional",
+    "title": "Coverletter Classic Traditional",
+    "category": "letters_and_memos",
+    "file_name": "CoverLetter_Classic_Traditional.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Classic_Traditional.docx"
   },
   {
-    "id": "academic_and_teaching_document_template_6",
-    "title": "Academic And Teaching Document Template 6",
-    "category": "academic_and_teaching",
-    "file_name": "academic_and_teaching_document_template_6.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_document_template_6.ott"
+    "id": "coverletter_left_sidebar",
+    "title": "Coverletter Left Sidebar",
+    "category": "letters_and_memos",
+    "file_name": "CoverLetter_Left_Sidebar.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Left_Sidebar.docx"
   },
   {
-    "id": "academic_and_teaching_template",
-    "title": "Academic And Teaching Template",
-    "category": "academic_and_teaching",
-    "file_name": "academic_and_teaching_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_and_teaching_template.ott"
+    "id": "coverletter_top_banner",
+    "title": "Coverletter Top Banner",
+    "category": "letters_and_memos",
+    "file_name": "CoverLetter_Top_Banner.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/CoverLetter_Top_Banner.docx"
   },
   {
-    "id": "academic_template_123",
-    "title": "Academic Template 123",
-    "category": "academic_and_teaching",
-    "file_name": "academic_template_123.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/academic_template_123.ott"
+    "id": "letter_classic_01_doublerule_serif",
+    "title": "Letter Classic 01 Doublerule Serif",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Classic_01_DoubleRule_Serif.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Classic_01_DoubleRule_Serif.docx"
   },
   {
-    "id": "classic_burgundy_template",
-    "title": "Classic Burgundy Template",
-    "category": "academic_and_teaching",
-    "file_name": "classic_burgundy_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/classic_burgundy_template.ott"
+    "id": "letter_classic_02_burgundy_formal",
+    "title": "Letter Classic 02 Burgundy Formal",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Classic_02_Burgundy_Formal.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Classic_02_Burgundy_Formal.docx"
   },
   {
-    "id": "effective_teaching_strategies_classroom_management",
-    "title": "Effective Teaching Strategies Classroom Management",
-    "category": "academic_and_teaching",
-    "file_name": "effective_teaching_strategies_classroom_management.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/effective_teaching_strategies_classroom_management.ott"
+    "id": "letter_classic_04_garamond_rightheader",
+    "title": "Letter Classic 04 Garamond Rightheader",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Classic_04_Garamond_RightHeader.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Classic_04_Garamond_RightHeader.docx"
   },
   {
-    "id": "modern_charcoal_teaching_document",
-    "title": "Modern Charcoal Teaching Document",
-    "category": "academic_and_teaching",
-    "file_name": "modern_charcoal_teaching_document.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_charcoal_teaching_document.ott"
+    "id": "letter_classic_05_forest_letterhead",
+    "title": "Letter Classic 05 Forest Letterhead",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Classic_05_Forest_Letterhead.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Classic_05_Forest_Letterhead.docx"
   },
   {
-    "id": "modern_emerald_clean_template",
-    "title": "Modern Emerald Clean Template",
-    "category": "academic_and_teaching",
-    "file_name": "modern_emerald_clean_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_emerald_clean_template.ott"
+    "id": "letter_modern_01_navy_sidebar_photo",
+    "title": "Letter Modern 01 Navy Sidebar Photo",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Modern_01_Navy_Sidebar_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Modern_01_Navy_Sidebar_Photo.docx"
   },
   {
-    "id": "modern_indigo_academic_template",
-    "title": "Modern Indigo Academic Template",
-    "category": "academic_and_teaching",
-    "file_name": "modern_indigo_academic_template.ott",
-    "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_indigo_academic_template.ott"
+    "id": "letter_modern_02_indigo_banner",
+    "title": "Letter Modern 02 Indigo Banner",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Modern_02_Indigo_Banner.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Modern_02_Indigo_Banner.docx"
   },
   {
-    "id": "modern_slate_teaching_document",
-    "title": "Modern Slate Teaching Document",
-    "category": "academic_and_teaching",
-    "file_name": "modern_slate_teaching_document.ott",
+    "id": "letter_modern_04_rose_stripe",
+    "title": "Letter Modern 04 Rose Stripe",
+    "category": "letters_and_memos",
+    "file_name": "Letter_Modern_04_Rose_Stripe.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Letter_Modern_04_Rose_Stripe.docx"
+  },
+  {
+    "id": "memo_classic_03_navy_institutional",
+    "title": "Memo Classic 03 Navy Institutional",
+    "category": "letters_and_memos",
+    "file_name": "Memo_Classic_03_Navy_Institutional.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Memo_Classic_03_Navy_Institutional.docx"
+  },
+  {
+    "id": "memo_modern_03_teal_grid",
+    "title": "Memo Modern 03 Teal Grid",
+    "category": "letters_and_memos",
+    "file_name": "Memo_Modern_03_Teal_Grid.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Memo_Modern_03_Teal_Grid.docx"
+  },
+  {
+    "id": "memo_modern_05_swiss_black",
+    "title": "Memo Modern 05 Swiss Black",
+    "category": "letters_and_memos",
+    "file_name": "Memo_Modern_05_Swiss_Black.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/Memo_Modern_05_Swiss_Black.docx"
+  },
+  {
+    "id": "classic_burgundy_letter",
+    "title": "Classic Burgundy Letter",
+    "category": "letters_and_memos",
+    "file_name": "classic_burgundy_letter.ott",
     "extension": ".ott",
-    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_slate_teaching_document.ott"
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/classic_burgundy_letter.ott"
+  },
+  {
+    "id": "classic_warm_gold_letters",
+    "title": "Classic Warm Gold Letters",
+    "category": "letters_and_memos",
+    "file_name": "classic_warm_gold_letters.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/classic_warm_gold_letters.ott"
+  },
+  {
+    "id": "letter_template_001",
+    "title": "Letter Template 001",
+    "category": "letters_and_memos",
+    "file_name": "letter_template_001.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/letter_template_001.ott"
+  },
+  {
+    "id": "modern_charcoal_business_letter",
+    "title": "Modern Charcoal Business Letter",
+    "category": "letters_and_memos",
+    "file_name": "modern_charcoal_business_letter.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_charcoal_business_letter.ott"
+  },
+  {
+    "id": "modern_emerald_clean_letter",
+    "title": "Modern Emerald Clean Letter",
+    "category": "letters_and_memos",
+    "file_name": "modern_emerald_clean_letter.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_emerald_clean_letter.ott"
+  },
+  {
+    "id": "modern_indigo_letter_template",
+    "title": "Modern Indigo Letter Template",
+    "category": "letters_and_memos",
+    "file_name": "modern_indigo_letter_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_indigo_letter_template.ott"
+  },
+  {
+    "id": "modern_slate_teal_letter",
+    "title": "Modern Slate Teal Letter",
+    "category": "letters_and_memos",
+    "file_name": "modern_slate_teal_letter.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/modern_slate_teal_letter.ott"
+  },
+  {
+    "id": "naval_crew_letter",
+    "title": "Naval Crew Letter",
+    "category": "letters_and_memos",
+    "file_name": "naval_crew_letter.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/naval_crew_letter.ott"
+  },
+  {
+    "id": "sample_letter_template",
+    "title": "Sample Letter Template",
+    "category": "letters_and_memos",
+    "file_name": "sample_letter_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/sample_letter_template.ott"
+  },
+  {
+    "id": "template_letter_001",
+    "title": "Template Letter 001",
+    "category": "letters_and_memos",
+    "file_name": "template_letter_001.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/letters_and_memos/template_letter_001.ott"
   },
   {
     "id": "classic_burgundy_labels_envelopes",
@@ -846,5 +686,565 @@
     "file_name": "modern_slate_teal_labels_envelopes.ott",
     "extension": ".ott",
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/labels_and_envelopes/modern_slate_teal_labels_envelopes.ott"
+  },
+  {
+    "id": "classic_burgundy_formal_menu",
+    "title": "Classic Burgundy Formal Menu",
+    "category": "everyday_lists_and_menus",
+    "file_name": "classic_burgundy_formal_menu.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_burgundy_formal_menu.ott"
+  },
+  {
+    "id": "classic_executive_lists",
+    "title": "Classic Executive Lists",
+    "category": "everyday_lists_and_menus",
+    "file_name": "classic_executive_lists.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_executive_lists.ott"
+  },
+  {
+    "id": "classic_warm_gold_lists",
+    "title": "Classic Warm Gold Lists",
+    "category": "everyday_lists_and_menus",
+    "file_name": "classic_warm_gold_lists.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/classic_warm_gold_lists.ott"
+  },
+  {
+    "id": "daily_essentials_menu_template",
+    "title": "Daily Essentials Menu Template",
+    "category": "everyday_lists_and_menus",
+    "file_name": "daily_essentials_menu_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/daily_essentials_menu_template.ott"
+  },
+  {
+    "id": "daily_pantry_inventory",
+    "title": "Daily Pantry Inventory",
+    "category": "everyday_lists_and_menus",
+    "file_name": "daily_pantry_inventory.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/daily_pantry_inventory.ott"
+  },
+  {
+    "id": "everyday_lists_menu_template",
+    "title": "Everyday Lists Menu Template",
+    "category": "everyday_lists_and_menus",
+    "file_name": "everyday_lists_menu_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/everyday_lists_menu_template.ott"
+  },
+  {
+    "id": "everyday_lists_menu_template_6",
+    "title": "Everyday Lists Menu Template 6",
+    "category": "everyday_lists_and_menus",
+    "file_name": "everyday_lists_menu_template_6.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/everyday_lists_menu_template_6.ott"
+  },
+  {
+    "id": "grocery_list_template",
+    "title": "Grocery List Template",
+    "category": "everyday_lists_and_menus",
+    "file_name": "grocery_list_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template.ott"
+  },
+  {
+    "id": "grocery_list_template_5",
+    "title": "Grocery List Template 5",
+    "category": "everyday_lists_and_menus",
+    "file_name": "grocery_list_template_5.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template_5.ott"
+  },
+  {
+    "id": "grocery_list_template_7",
+    "title": "Grocery List Template 7",
+    "category": "everyday_lists_and_menus",
+    "file_name": "grocery_list_template_7.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/everyday_lists_and_menus/grocery_list_template_7.ott"
+  },
+  {
+    "id": "resume_banner_photo_twocol",
+    "title": "Resume Banner Photo Twocol",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Banner_Photo_TwoCol.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Banner_Photo_TwoCol.docx"
+  },
+  {
+    "id": "resume_classic_01_executive_doublerule",
+    "title": "Resume Classic 01 Executive Doublerule",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_01_Executive_DoubleRule.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_01_Executive_DoubleRule.docx"
+  },
+  {
+    "id": "resume_classic_02_timeline_legal",
+    "title": "Resume Classic 02 Timeline Legal",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_02_Timeline_Legal.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_02_Timeline_Legal.docx"
+  },
+  {
+    "id": "resume_classic_03_traditional_centered",
+    "title": "Resume Classic 03 Traditional Centered",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_03_Traditional_Centered.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_03_Traditional_Centered.docx"
+  },
+  {
+    "id": "resume_classic_04_academic_cv",
+    "title": "Resume Classic 04 Academic Cv",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_04_Academic_CV.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_04_Academic_CV.docx"
+  },
+  {
+    "id": "resume_classic_05_ivy_league",
+    "title": "Resume Classic 05 Ivy League",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_05_Ivy_League.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_05_Ivy_League.docx"
+  },
+  {
+    "id": "resume_classic_centered",
+    "title": "Resume Classic Centered",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Classic_Centered.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Classic_Centered.docx"
+  },
+  {
+    "id": "resume_executive_topright",
+    "title": "Resume Executive Topright",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Executive_TopRight.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Executive_TopRight.docx"
+  },
+  {
+    "id": "resume_modern_01_navy_sidebar_photo",
+    "title": "Resume Modern 01 Navy Sidebar Photo",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Modern_01_Navy_Sidebar_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Modern_01_Navy_Sidebar_Photo.docx"
+  },
+  {
+    "id": "resume_modern_02_teal_hero_photo",
+    "title": "Resume Modern 02 Teal Hero Photo",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Modern_02_Teal_Hero_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Modern_02_Teal_Hero_Photo.docx"
+  },
+  {
+    "id": "resume_modern_03_indigo_kpi_photo",
+    "title": "Resume Modern 03 Indigo Kpi Photo",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Modern_03_Indigo_KPI_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Modern_03_Indigo_KPI_Photo.docx"
+  },
+  {
+    "id": "resume_modern_04_charcoal_cards_photo",
+    "title": "Resume Modern 04 Charcoal Cards Photo",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Modern_04_Charcoal_Cards_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Modern_04_Charcoal_Cards_Photo.docx"
+  },
+  {
+    "id": "resume_modern_05_swiss_grid",
+    "title": "Resume Modern 05 Swiss Grid",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Modern_05_Swiss_Grid.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Modern_05_Swiss_Grid.docx"
+  },
+  {
+    "id": "resume_sidebar_photo",
+    "title": "Resume Sidebar Photo",
+    "category": "resumes_and_cv",
+    "file_name": "Resume_Sidebar_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/Resume_Sidebar_Photo.docx"
+  },
+  {
+    "id": "burgundy_classic_resume",
+    "title": "Burgundy Classic Resume",
+    "category": "resumes_and_cv",
+    "file_name": "burgundy_classic_resume.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/burgundy_classic_resume.ott"
+  },
+  {
+    "id": "classic_corporate_navy_resume",
+    "title": "Classic Corporate Navy Resume",
+    "category": "resumes_and_cv",
+    "file_name": "classic_corporate_navy_resume.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_corporate_navy_resume.ott"
+  },
+  {
+    "id": "classic_editorial_resume_template",
+    "title": "Classic Editorial Resume Template",
+    "category": "resumes_and_cv",
+    "file_name": "classic_editorial_resume_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_editorial_resume_template.ott"
+  },
+  {
+    "id": "classic_warm_gold_cv_template",
+    "title": "Classic Warm Gold Cv Template",
+    "category": "resumes_and_cv",
+    "file_name": "classic_warm_gold_cv_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/classic_warm_gold_cv_template.ott"
+  },
+  {
+    "id": "emerald_resume_template",
+    "title": "Emerald Resume Template",
+    "category": "resumes_and_cv",
+    "file_name": "emerald_resume_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/emerald_resume_template.ott"
+  },
+  {
+    "id": "executive_classic_cv",
+    "title": "Executive Classic Cv",
+    "category": "resumes_and_cv",
+    "file_name": "executive_classic_cv.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/executive_classic_cv.ott"
+  },
+  {
+    "id": "modern_bold_indigo_resume_template",
+    "title": "Modern Bold Indigo Resume Template",
+    "category": "resumes_and_cv",
+    "file_name": "modern_bold_indigo_resume_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_bold_indigo_resume_template.ott"
+  },
+  {
+    "id": "modern_charcoal_techno_resume",
+    "title": "Modern Charcoal Techno Resume",
+    "category": "resumes_and_cv",
+    "file_name": "modern_charcoal_techno_resume.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_charcoal_techno_resume.ott"
+  },
+  {
+    "id": "modern_minimalist_cv_template",
+    "title": "Modern Minimalist Cv Template",
+    "category": "resumes_and_cv",
+    "file_name": "modern_minimalist_cv_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_minimalist_cv_template.ott"
+  },
+  {
+    "id": "modern_slate_resume",
+    "title": "Modern Slate Resume",
+    "category": "resumes_and_cv",
+    "file_name": "modern_slate_resume.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes_and_cv/modern_slate_resume.ott"
+  },
+  {
+    "id": "form_classic_04_client_intake",
+    "title": "Form Classic 04 Client Intake",
+    "category": "billing_and_forms",
+    "file_name": "Form_Classic_04_Client_Intake.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Form_Classic_04_Client_Intake.docx"
+  },
+  {
+    "id": "form_modern_04_swiss_expense",
+    "title": "Form Modern 04 Swiss Expense",
+    "category": "billing_and_forms",
+    "file_name": "Form_Modern_04_Swiss_Expense.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Form_Modern_04_Swiss_Expense.docx"
+  },
+  {
+    "id": "form_modern_05_charcoal_po",
+    "title": "Form Modern 05 Charcoal Po",
+    "category": "billing_and_forms",
+    "file_name": "Form_Modern_05_Charcoal_PO.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Form_Modern_05_Charcoal_PO.docx"
+  },
+  {
+    "id": "invoice_classic_01_forest_ledger",
+    "title": "Invoice Classic 01 Forest Ledger",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Classic_01_Forest_Ledger.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Classic_01_Forest_Ledger.docx"
+  },
+  {
+    "id": "invoice_classic_02_legal_retainer",
+    "title": "Invoice Classic 02 Legal Retainer",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Classic_02_Legal_Retainer.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Classic_02_Legal_Retainer.docx"
+  },
+  {
+    "id": "invoice_dark_header",
+    "title": "Invoice Dark Header",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Dark_Header.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Dark_Header.docx"
+  },
+  {
+    "id": "invoice_minimalist_green",
+    "title": "Invoice Minimalist Green",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Minimalist_Green.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Minimalist_Green.docx"
+  },
+  {
+    "id": "invoice_modern_01_navy_zebra",
+    "title": "Invoice Modern 01 Navy Zebra",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Modern_01_Navy_Zebra.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Modern_01_Navy_Zebra.docx"
+  },
+  {
+    "id": "invoice_modern_02_teal_statement",
+    "title": "Invoice Modern 02 Teal Statement",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Modern_02_Teal_Statement.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Modern_02_Teal_Statement.docx"
+  },
+  {
+    "id": "invoice_modern_03_indigo_callout",
+    "title": "Invoice Modern 03 Indigo Callout",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_Modern_03_Indigo_Callout.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_Modern_03_Indigo_Callout.docx"
+  },
+  {
+    "id": "invoice_twocolumn_split",
+    "title": "Invoice Twocolumn Split",
+    "category": "billing_and_forms",
+    "file_name": "Invoice_TwoColumn_Split.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Invoice_TwoColumn_Split.docx"
+  },
+  {
+    "id": "receipt_classic_03_advisory_remittance",
+    "title": "Receipt Classic 03 Advisory Remittance",
+    "category": "billing_and_forms",
+    "file_name": "Receipt_Classic_03_Advisory_Remittance.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Receipt_Classic_03_Advisory_Remittance.docx"
+  },
+  {
+    "id": "statement_classic_05_royalty_garamond",
+    "title": "Statement Classic 05 Royalty Garamond",
+    "category": "billing_and_forms",
+    "file_name": "Statement_Classic_05_Royalty_Garamond.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/Statement_Classic_05_Royalty_Garamond.docx"
+  },
+  {
+    "id": "billing_and_forms_document",
+    "title": "Billing And Forms Document",
+    "category": "billing_and_forms",
+    "file_name": "billing_and_forms_document.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_and_forms_document.ott"
+  },
+  {
+    "id": "billing_and_forms_document_123",
+    "title": "Billing And Forms Document 123",
+    "category": "billing_and_forms",
+    "file_name": "billing_and_forms_document_123.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_and_forms_document_123.ott"
+  },
+  {
+    "id": "billing_form_123",
+    "title": "Billing Form 123",
+    "category": "billing_and_forms",
+    "file_name": "billing_form_123.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_form_123.ott"
+  },
+  {
+    "id": "billing_form_123_7",
+    "title": "Billing Form 123 7",
+    "category": "billing_and_forms",
+    "file_name": "billing_form_123_7.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_form_123_7.ott"
+  },
+  {
+    "id": "billing_template",
+    "title": "Billing Template",
+    "category": "billing_and_forms",
+    "file_name": "billing_template.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template.ott"
+  },
+  {
+    "id": "billing_template_123456",
+    "title": "Billing Template 123456",
+    "category": "billing_and_forms",
+    "file_name": "billing_template_123456.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template_123456.ott"
+  },
+  {
+    "id": "billing_template_2023_01",
+    "title": "Billing Template 2023 01",
+    "category": "billing_and_forms",
+    "file_name": "billing_template_2023_01.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/billing_template_2023_01.ott"
+  },
+  {
+    "id": "classic_burgundy_billing_form",
+    "title": "Classic Burgundy Billing Form",
+    "category": "billing_and_forms",
+    "file_name": "classic_burgundy_billing_form.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/classic_burgundy_billing_form.ott"
+  },
+  {
+    "id": "classic_warm_gold_billing_form",
+    "title": "Classic Warm Gold Billing Form",
+    "category": "billing_and_forms",
+    "file_name": "classic_warm_gold_billing_form.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/classic_warm_gold_billing_form.ott"
+  },
+  {
+    "id": "modern_charcoal_tech_billing_form",
+    "title": "Modern Charcoal Tech Billing Form",
+    "category": "billing_and_forms",
+    "file_name": "modern_charcoal_tech_billing_form.ott",
+    "extension": ".ott",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/modern_charcoal_tech_billing_form.ott"
+  },
+  {
+    "id": "coverpage_classic_01_framed_monograph",
+    "title": "Coverpage Classic 01 Framed Monograph",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Classic_01_Framed_Monograph.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Classic_01_Framed_Monograph.docx"
+  },
+  {
+    "id": "coverpage_classic_02_doublerule_executive",
+    "title": "Coverpage Classic 02 Doublerule Executive",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Classic_02_DoubleRule_Executive.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Classic_02_DoubleRule_Executive.docx"
+  },
+  {
+    "id": "coverpage_classic_03_academic_thesis",
+    "title": "Coverpage Classic 03 Academic Thesis",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Classic_03_Academic_Thesis.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Classic_03_Academic_Thesis.docx"
+  },
+  {
+    "id": "coverpage_classic_04_forest_heritage",
+    "title": "Coverpage Classic 04 Forest Heritage",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Classic_04_Forest_Heritage.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Classic_04_Forest_Heritage.docx"
+  },
+  {
+    "id": "coverpage_classic_05_legal_binder",
+    "title": "Coverpage Classic 05 Legal Binder",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Classic_05_Legal_Binder.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Classic_05_Legal_Binder.docx"
+  },
+  {
+    "id": "coverpage_dark_banner",
+    "title": "Coverpage Dark Banner",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Dark_Banner.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Dark_Banner.docx"
+  },
+  {
+    "id": "coverpage_formal_centered",
+    "title": "Coverpage Formal Centered",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Formal_Centered.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Formal_Centered.docx"
+  },
+  {
+    "id": "coverpage_modern_01_crimson_pillar",
+    "title": "Coverpage Modern 01 Crimson Pillar",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Modern_01_Crimson_Pillar.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Modern_01_Crimson_Pillar.docx"
+  },
+  {
+    "id": "coverpage_modern_02_midnight_hero",
+    "title": "Coverpage Modern 02 Midnight Hero",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Modern_02_Midnight_Hero.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Modern_02_Midnight_Hero.docx"
+  },
+  {
+    "id": "coverpage_modern_03_teal_photo_brief",
+    "title": "Coverpage Modern 03 Teal Photo Brief",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Modern_03_Teal_Photo_Brief.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Modern_03_Teal_Photo_Brief.docx"
+  },
+  {
+    "id": "coverpage_modern_04_swiss_amber",
+    "title": "Coverpage Modern 04 Swiss Amber",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Modern_04_Swiss_Amber.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Modern_04_Swiss_Amber.docx"
+  },
+  {
+    "id": "coverpage_modern_05_indigo_dark_card",
+    "title": "Coverpage Modern 05 Indigo Dark Card",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Modern_05_Indigo_Dark_Card.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Modern_05_Indigo_Dark_Card.docx"
+  },
+  {
+    "id": "coverpage_vertical_accent",
+    "title": "Coverpage Vertical Accent",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Vertical_Accent.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Vertical_Accent.docx"
   }
 ]
