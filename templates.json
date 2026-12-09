@@ -80,6 +80,110 @@
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/academic_and_teaching/modern_slate_teaching_document.ott"
   },
   {
+    "id": "invoice_dark_header",
+    "title": "Invoice Dark Header",
+    "category": "invoices",
+    "file_name": "Invoice_Dark_Header.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/invoices/Invoice_Dark_Header.docx"
+  },
+  {
+    "id": "invoice_minimalist_green",
+    "title": "Invoice Minimalist Green",
+    "category": "invoices",
+    "file_name": "Invoice_Minimalist_Green.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/invoices/Invoice_Minimalist_Green.docx"
+  },
+  {
+    "id": "invoice_twocolumn_split",
+    "title": "Invoice Twocolumn Split",
+    "category": "invoices",
+    "file_name": "Invoice_TwoColumn_Split.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/invoices/Invoice_TwoColumn_Split.docx"
+  },
+  {
+    "id": "resume_banner_photo_twocol",
+    "title": "Resume Banner Photo Twocol",
+    "category": "resumes",
+    "file_name": "Resume_Banner_Photo_TwoCol.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes/Resume_Banner_Photo_TwoCol.docx"
+  },
+  {
+    "id": "resume_classic_centered",
+    "title": "Resume Classic Centered",
+    "category": "resumes",
+    "file_name": "Resume_Classic_Centered.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes/Resume_Classic_Centered.docx"
+  },
+  {
+    "id": "resume_executive_topright",
+    "title": "Resume Executive Topright",
+    "category": "resumes",
+    "file_name": "Resume_Executive_TopRight.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes/Resume_Executive_TopRight.docx"
+  },
+  {
+    "id": "resume_sidebar_photo",
+    "title": "Resume Sidebar Photo",
+    "category": "resumes",
+    "file_name": "Resume_Sidebar_Photo.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/resumes/Resume_Sidebar_Photo.docx"
+  },
+  {
+    "id": "proposal_executive_callout",
+    "title": "Proposal Executive Callout",
+    "category": "project_proposals",
+    "file_name": "Proposal_Executive_Callout.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/project_proposals/Proposal_Executive_Callout.docx"
+  },
+  {
+    "id": "proposal_milestone_grid",
+    "title": "Proposal Milestone Grid",
+    "category": "project_proposals",
+    "file_name": "Proposal_Milestone_Grid.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/project_proposals/Proposal_Milestone_Grid.docx"
+  },
+  {
+    "id": "proposal_sidebar_snapshot",
+    "title": "Proposal Sidebar Snapshot",
+    "category": "project_proposals",
+    "file_name": "Proposal_Sidebar_Snapshot.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/project_proposals/Proposal_Sidebar_Snapshot.docx"
+  },
+  {
+    "id": "coverletter_classic_traditional",
+    "title": "Coverletter Classic Traditional",
+    "category": "cover_letters",
+    "file_name": "CoverLetter_Classic_Traditional.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_letters/CoverLetter_Classic_Traditional.docx"
+  },
+  {
+    "id": "coverletter_left_sidebar",
+    "title": "Coverletter Left Sidebar",
+    "category": "cover_letters",
+    "file_name": "CoverLetter_Left_Sidebar.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_letters/CoverLetter_Left_Sidebar.docx"
+  },
+  {
+    "id": "coverletter_top_banner",
+    "title": "Coverletter Top Banner",
+    "category": "cover_letters",
+    "file_name": "CoverLetter_Top_Banner.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_letters/CoverLetter_Top_Banner.docx"
+  },
+  {
     "id": "burgundy_classic_invitation",
     "title": "Burgundy Classic Invitation",
     "category": "cards_and_invitations",
@@ -718,5 +822,29 @@
     "file_name": "modern_charcoal_tech_billing_form.ott",
     "extension": ".ott",
     "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/billing_and_forms/modern_charcoal_tech_billing_form.ott"
+  },
+  {
+    "id": "coverpage_dark_banner",
+    "title": "Coverpage Dark Banner",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Dark_Banner.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Dark_Banner.docx"
+  },
+  {
+    "id": "coverpage_formal_centered",
+    "title": "Coverpage Formal Centered",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Formal_Centered.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Formal_Centered.docx"
+  },
+  {
+    "id": "coverpage_vertical_accent",
+    "title": "Coverpage Vertical Accent",
+    "category": "cover_pages",
+    "file_name": "CoverPage_Vertical_Accent.docx",
+    "extension": ".docx",
+    "download_url": "https://raw.githubusercontent.com/NemasisBrowser/NemasisDocs-Templates/main/templates/cover_pages/CoverPage_Vertical_Accent.docx"
   }
 ]
