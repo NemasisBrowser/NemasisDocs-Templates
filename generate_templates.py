@@ -1,9 +1,8 @@
 import os
-import shutil
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.table import WD_TABLE_ALIGNMENT, WD_ALIGN_VERTICAL
+from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml import OxmlElement, parse_xml
 from docx.oxml.ns import nsdecls, qn
 
@@ -67,9 +66,6 @@ def style_run(run, font_name="Calibri", size=10.5, bold=False, italic=False, col
     run.italic = italic
     run.font.color.rgb = RGBColor.from_string(color_hex)
 
-# ==========================================
-# 1. RESUMES (4 Distinct Layouts)
-# ==========================================
 def build_resumes(folder):
     # Layout A: Left Dark Sidebar + Photo Placeholder
     doc = Document()
@@ -108,7 +104,7 @@ def build_resumes(folder):
         style_run(b.add_run(body), "Segoe UI", 10, False, False, "334155")
     doc.save(os.path.join(folder, "Resume_Sidebar_Photo.docx"))
 
-    # Layout B: Top-Right Contact Split (No Photo, Executive Style)
+    # Layout B: Top-Right Contact Split
     doc = Document()
     tbl = doc.add_table(rows=1, cols=2)
     remove_table_borders(tbl)
@@ -183,3 +179,9 @@ def build_resumes(folder):
         tp.paragraph_format.space_before = Pt(10)
         style_run(tp.add_run(title), "Calibri", 11, True, False, "111827")
         cp = doc.add_paragraph()
+        style_run(cp.add_run(content), "Calibri", 10, False, False, "1F2937")
+    doc.save(os.path.join(folder, "Resume_Classic_Centered.docx"))
+
+def build_cover_pages(folder):
+    # Layout A: Bold Left Vertical Accent Bar
+    doc = Document()
